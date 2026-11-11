@@ -132,15 +132,17 @@ export const HeroSection: React.FC = () => {
         
         {/* Navigation Bar */}
         <header className="relative flex items-center justify-between w-full pointer-events-auto">
-          <a
-            href="#"
-            onMouseEnter={() => setIsHovered(true)}
-            onMouseLeave={() => setIsHovered(false)}
-            className="text-xs sm:text-sm font-semibold tracking-[0.3em] uppercase text-[#EAD8C7] hover:opacity-75 transition-opacity"
-            style={{ fontFamily: "'Montserrat', sans-serif" }}
-          >
-            DARSHIL DETROJA
-          </a>
+          <h1 className="text-xs sm:text-sm font-semibold tracking-[0.3em] uppercase text-[#EAD8C7] m-0 p-0 inline">
+            <a
+              href="#"
+              onMouseEnter={() => setIsHovered(true)}
+              onMouseLeave={() => setIsHovered(false)}
+              className="hover:opacity-75 transition-opacity"
+              style={{ fontFamily: "'Montserrat', sans-serif" }}
+            >
+              DARSHIL DETROJA
+            </a>
+          </h1>
 
           {/* Desktop Navigation Links */}
           <nav
@@ -264,7 +266,9 @@ export const HeroSection: React.FC = () => {
           >
             {/* Massive Condensed Headline */}
             <motion.div variants={fadeUpVariants} className="relative mb-3.5 select-none">
-              <h1
+              <div
+                role="heading"
+                aria-level={2}
                 className="text-[3.3rem] xs:text-[4.2rem] sm:text-7xl md:text-8xl lg:text-[7.2rem] xl:text-[7.8rem] tracking-tight uppercase leading-[0.85]"
                 style={{ fontFamily: "'Bebas Neue', sans-serif" }}
               >
@@ -282,7 +286,7 @@ export const HeroSection: React.FC = () => {
                 <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#DFBE8A] via-[#9B7640] to-[#342410] drop-shadow-[0_10px_30px_rgba(155,118,64,0.4)]">
                   SOLUTIONS
                 </span>
-              </h1>
+              </div>
             </motion.div>
 
             {/* Subtitle Technologies */}
@@ -291,7 +295,7 @@ export const HeroSection: React.FC = () => {
                 className="text-[9.5px] xs:text-[10.5px] sm:text-[11px] md:text-xs font-normal tracking-[0.2em] sm:tracking-[0.28em] uppercase text-[#C4B29E] leading-relaxed"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                COMPUTER ENGINEER <span className="text-[#8C6D4F] mx-1">•</span> WEB DEVELOPER <span className="text-[#8C6D4F] mx-1">•</span> AI / ML ENTHUSIAST
+                BEST WEB DEVELOPER IN MORBI <span className="text-[#8C6D4F] mx-1">•</span> MARWADI UNIVERSITY <span className="text-[#8C6D4F] mx-1">•</span> AI / ML ENTHUSIAST
               </p>
             </motion.div>
 
@@ -302,9 +306,7 @@ export const HeroSection: React.FC = () => {
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
               <p>
-                Computer Engineering student at Marwadi University crafting responsive, user-friendly web applications and exploring modern AI/ML technologies.
-                <br className="hidden sm:inline" />
-                {' '}Turning complex engineering challenges into impactful, real-world digital solutions.
+                Official portfolio of Darshil Detroja — top web developer from Morbi and Computer Engineering student at Marwadi University crafting responsive, modern web applications and AI-driven solutions.
               </p>
             </motion.div>
 

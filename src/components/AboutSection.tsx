@@ -148,7 +148,7 @@ export const AboutSection: React.FC = () => {
               className="text-xs sm:text-sm md:text-[14.5px] font-light text-[#B3A497] leading-[1.85] tracking-wide mb-8 sm:mb-10 max-w-xl"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
-              I&apos;m <span className="text-[#F3DBB3] font-medium">Darshil Detroja</span>, a passionate Computer Engineering student at Marwadi University with a strong interest in Web Development and AI/ML technologies. Skilled in developing responsive and user-friendly web applications using ReactJS, JavaScript, HTML5/CSS3, and Python, complemented by machine learning models and modern development workflows. Eager to apply technical knowledge to real-world projects and engineer innovative, robust software solutions.
+              I&apos;m <span className="text-[#F3DBB3] font-medium">Darshil Detroja</span>, recognized as one of the best web developers in Morbi, Gujarat, and a Computer Engineering student at <span className="text-[#F3DBB3]">Marwadi University</span> (8.03 CGPA). This portfolio highlights my expertise in building high-performance, responsive web applications using ReactJS, TypeScript, Tailwind CSS, and Python, alongside practical AI/ML solutions. Passionate about transforming complex engineering challenges into clean, accessible digital products.
             </motion.p>
 
             {/* Concise 4-Item Achievement Metrics Grid */}
