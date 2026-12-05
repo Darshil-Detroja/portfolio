@@ -73,7 +73,7 @@ export const ContactSection: React.FC = () => {
                   className="text-[10px] sm:text-[11px] font-medium tracking-[0.35em] uppercase text-[#D4AF37]"
                   style={{ fontFamily: "'Montserrat', sans-serif" }}
                 >
-                  05 / CONTACT
+                  06 / CONTACT
                 </span>
                 <div className="w-16 h-[1px] bg-gradient-to-r from-[#D4AF37]/80 via-[#8C6D4F]/40 to-transparent" />
               </motion.div>
@@ -103,7 +103,7 @@ export const ContactSection: React.FC = () => {
                 className="text-xs sm:text-[13px] font-light text-[#A8988B] leading-relaxed max-w-md mb-6 sm:mb-8"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                Open for software engineering roles, web development projects, AI/ML initiatives, or technical inquiries. Fill out the dispatch form and your message will be forwarded directly to my mailbox.
+                Open for software engineering roles, web development projects, AI/ML initiatives, or custom digital invitations (Marriage, Randal Utsav, &amp; any function — message to see sample websites). Fill out the dispatch form and your message will be forwarded directly to my mailbox.
               </p>
 
               {/* Direct Channels Cards */}
@@ -272,7 +272,7 @@ export const ContactSection: React.FC = () => {
                     rows={4}
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    placeholder="Describe your project, opportunity, or collaboration idea..."
+                    placeholder="Describe your project, custom invitation (Marriage, Randal Utsav, function), or ask to view sample websites..."
                     className="w-full bg-[#120F0C] border border-[#8C6D4F]/30 focus:border-[#D4AF37] text-base md:text-xs text-white placeholder-[#8C6D4F]/50 p-3.5 sm:p-4 outline-none rounded-sm transition-colors resize-none"
                     style={{ fontFamily: "'Montserrat', sans-serif" }}
                   />

@@ -37,7 +37,7 @@ const journey: RouteStop[] = [
     year: '2023 - 2027',
     title: 'B.TECH IN COMPUTER ENGINEERING',
     organization: 'MARWADI UNIVERSITY - RAJKOT',
-    description: 'Pursuing Bachelor of Technology with an 8.03 CGPA. Specializing in Web Development, Machine Learning, Data Structures & Algorithms, and collaborative software engineering.',
+    description: 'Pursuing Bachelor of Technology with an 8.00 CGPA. Specializing in Web Development, Machine Learning, Data Structures & Algorithms, and collaborative software engineering.',
   },
   {
     id: '04',
@@ -57,6 +57,12 @@ const journey: RouteStop[] = [
 
 const certifications: Certification[] = [
   {
+    title: 'Virtual Internship Cisco AICTE in Artificial Intelligence',
+    issuer: 'AICTE',
+    year: '2026',
+    domain: 'AI Virtual Internship',
+  },
+  {
     title: 'CCNA: Introduction to Modern AI',
     issuer: 'Cisco Networking Academy',
     year: '2026',
@@ -73,12 +79,6 @@ const certifications: Certification[] = [
     issuer: 'Infosys',
     year: '2025',
     domain: 'Python / ML Modeling',
-  },
-  {
-    title: 'CCNA: Switching, Routing & Wireless',
-    issuer: 'Cisco Networking Academy',
-    year: '2025',
-    domain: 'Networks & Protocols',
   },
   {
     title: 'Python for Data Science',

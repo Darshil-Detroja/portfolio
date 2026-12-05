@@ -32,6 +32,7 @@ const navItems = [
   { name: 'PROJECTS', href: '#work' },
   { name: 'SKILLS', href: '#skills' },
   { name: 'EXPERIENCE', href: '#experience' },
+  { name: 'INVITATIONS', href: '#invitations' },
   { name: 'CONTACT', href: '#contact' },
 ];
 
@@ -146,7 +147,7 @@ export const HeroSection: React.FC = () => {
 
           {/* Desktop Navigation Links */}
           <nav
-            className="hidden md:flex items-center space-x-8 lg:space-x-10 text-[11px] tracking-[0.28em] font-light uppercase text-[#C4B5A5] absolute left-1/2 -translate-x-1/2"
+            className="hidden md:flex items-center space-x-5 lg:space-x-8 text-[10.5px] lg:text-[11px] tracking-[0.22em] lg:tracking-[0.26em] font-light uppercase text-[#C4B5A5] absolute left-1/2 -translate-x-1/2 whitespace-nowrap"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
             {navItems.map((item) => (
