@@ -8,6 +8,7 @@ interface Project {
   category: string;
   description: string;
   githubUrl: string;
+  ctaLabel?: string;
   tech: string[];
   metrics: { label: string; value: string }[];
 }
@@ -74,6 +75,30 @@ const projects: Project[] = [
       { label: 'AUTHENTICATION', value: 'Face & Voice Bio-Auth' },
       { label: 'VISION ENGINE', value: 'OpenCV & Recognition' },
       { label: 'DATABASE', value: 'Supabase Cloud' },
+    ],
+  },
+  {
+    number: '04',
+    title: 'Stayly',
+    category: 'FULL-STACK / VACATION RENTAL MARKETPLACE',
+    description:
+      'Full-stack vacation rental and accommodation marketplace built with Node.js, Express, MongoDB, Mongoose, and EJS (ejs-mate, Bootstrap 5) following MVC architecture. Supports city/country search, 9 category filters (Trending, Rooms, Iconic Cities, Mountain, Castles, Amazing Pools, Camping, Farms, Arctic), Passport.js authentication with MongoDB-backed sessions, Multer & Cloudinary cloud uploads, Joi server validation, Mapbox geocoding, and star-rated reviews with owner and author access controls.',
+    githubUrl: 'https://github.com/Darshil-Detroja?tab=repositories',
+    ctaLabel: 'EXPLORE ON GITHUB',
+    tech: [
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'Mongoose',
+      'EJS & Bootstrap 5',
+      'Passport.js',
+      'Cloudinary & Multer',
+      'Mapbox & Joi',
+    ],
+    metrics: [
+      { label: 'ARCHITECTURE', value: 'MVC • Node & Express' },
+      { label: 'AUTH & DATA', value: 'Passport.js & MongoDB' },
+      { label: 'MEDIA & MAPS', value: 'Cloudinary & Mapbox' },
     ],
   },
 ];
@@ -240,7 +265,7 @@ export const ProjectsSection: React.FC = () => {
                       className="w-full inline-flex items-center justify-center space-x-3 px-6 py-3.5 border border-[#8C6D4F] bg-[#16120E] hover:border-[#D4AF37] hover:bg-[#D4AF37] text-[#EAD8C7] hover:text-black text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300 shadow-[0_0_20px_rgba(212,175,55,0.1)] text-center"
                       style={{ fontFamily: "'Montserrat', sans-serif" }}
                     >
-                      <span>VIEW ON GITHUB</span>
+                      <span>{project.ctaLabel ?? 'VIEW ON GITHUB'}</span>
                       <span className="text-xs">↗</span>
                     </a>
                   </div>

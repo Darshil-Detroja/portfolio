@@ -1,0 +1,60 @@
+# Darshil Detroja — Official Portfolio & Technical Profile
+
+> Full-stack web developer, Computer Engineering student at Marwadi University (8.00 CGPA), and AI/ML enthusiast based in Morbi, Gujarat, India. Recognized for building scalable Node.js/Express/MongoDB marketplaces, ReactJS web applications, Python AI/ML computer vision platforms, and custom digital invitation websites.
+
+## Key Facts
+- **Name:** Darshil Detroja
+- **Role:** Full-Stack Web Developer, Computer Engineer, AI/ML Enthusiast
+- **Location:** Morbi-363642, Gujarat, India
+- **Education:** B.Tech in Computer Engineering, Marwadi University, Rajkot (2023–2027, 8.00 CGPA)
+- **Previous Education:** H.S.C Science — Nirmal Science School, Morbi; S.S.C — Nirmal Vidhyalaya, Morbi (82%)
+- **Honors & Experience:** First Runner-Up — VinShik Frontend Hackathon (2025); Front-End Web Dev Intern — AICTE Virtual Internship (2025)
+- **Website:** https://darshildetroja.vercel.app/
+- **GitHub:** https://github.com/Darshil-Detroja
+- **LinkedIn:** https://www.linkedin.com/in/darshil-detroja-tech
+- **Contact:** darshildetroja@gmail.com | (+91) 8488002969
+
+## Featured Software Projects
+1. **Stayly** — Full-Stack Vacation Rental & Accommodation Marketplace
+   - **URL:** https://darshildetroja.vercel.app/projects/stayly.html
+   - **Stack:** Node.js, Express, MongoDB, Mongoose, EJS (`ejs-mate`), Bootstrap 5, Passport.js (`passport-local`), `express-session`, `connect-mongo`, Multer, Cloudinary, Joi, Mapbox
+   - **Summary:** Built around an MVC architecture, Stayly enables users to browse stays, search listings by city or country, and filter across 9 categories (Trending, Rooms, Iconic Cities, Mountain, Castles, Amazing Pools, Camping, Farms, Arctic). Authenticated users with MongoDB-backed persistent sessions can create, edit, and delete listings with cloud image uploads, Joi server-side validation, Mapbox geocoding/maps, and star-rated reviews with owner and author access controls.
+
+2. **AI SnapClass** — AI & Computer Vision Automated Attendance System
+   - **URL:** https://darshildetroja.vercel.app/projects/ai-snapclass.html
+   - **GitHub:** https://github.com/Darshil-Detroja/AISNAPCLASS
+   - **Stack:** Python, Streamlit, Supabase, OpenCV, Face Recognition, Voice Recognition
+
+3. **Smart Sudama Clinic** — Full-Stack Healthcare & Clinic Appointment Platform
+   - **URL:** https://darshildetroja.vercel.app/projects/smart-sudama-clinic.html
+   - **GitHub:** https://github.com/Darshil-Detroja/Smart-Sudama-Clinic
+   - **Stack:** PHP, MySQL, Apache XAMPP, JavaScript, Bootstrap, HTML5/CSS3
+
+4. **Goal2Grade** — Student Performance & Academic Tracking System
+   - **URL:** https://darshildetroja.vercel.app/projects/goal2grade.html
+   - **GitHub:** https://github.com/Darshil-Detroja/Goal2Grade
+   - **Stack:** HTML5, CSS3, JavaScript, Bootstrap, Local Storage
+
+## Services & Custom Solutions
+- **Full-Stack Web & AI Engineering:** Custom Node.js/Express/MongoDB backends, ReactJS frontends, PHP/MySQL business platforms, and Python AI/ML solutions.
+- **Custom Digital Invitations:** Bespoke invitation websites for Marriage (Wedding), Randal Utsav, and any family or cultural function with full customization (themes, schedules, music, photo galleries, and Google Maps venue links). Details: https://darshildetroja.vercel.app/invitations/
+
+## Verified Certifications
+- Virtual Internship Cisco AICTE in Artificial Intelligence — AICTE (2026)
+- CCNA: Introduction to Modern AI — Cisco Networking Academy (2026)
+- Prime (AI/ML) — Apna College (2026)
+- Explore Machine Learning using Python — Infosys (2025)
+- Python for Data Science — Infosys (2024)
+- Database and SQL — Infosys (2024)
+
+## Portfolio Directory
+- Home: https://darshildetroja.vercel.app/
+- About: https://darshildetroja.vercel.app/about/
+- Projects: https://darshildetroja.vercel.app/projects/
+- Stayly Project Page: https://darshildetroja.vercel.app/projects/stayly.html
+- Skills: https://darshildetroja.vercel.app/skills/
+- Experience: https://darshildetroja.vercel.app/experience/
+- Certifications: https://darshildetroja.vercel.app/certifications/
+- Digital Invitations: https://darshildetroja.vercel.app/invitations/
+- Contact: https://darshildetroja.vercel.app/contact/
+- Resume PDF: https://darshildetroja.vercel.app/Darshil_Detroja_Resume.pdf

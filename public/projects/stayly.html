@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stayly — Vacation Rental Marketplace | Darshil Detroja | Morbi Developer</title>
+  <meta name="description" content="Stayly is a full-stack vacation rental and accommodation marketplace built by Darshil Detroja with Node.js, Express, MongoDB, Mongoose, EJS, Bootstrap 5, Passport.js, Cloudinary, Multer, Joi, and Mapbox." />
+  <meta name="keywords" content="Stayly, Stayly vacation rental, Darshil Detroja, Morbi best developer, Marwadi University, Node.js, Express, MongoDB, Mongoose, EJS, ejs-mate, Bootstrap 5, MVC architecture, Passport.js, connect-mongo, Cloudinary, Multer, Joi validation, Mapbox geocoding, Full-Stack Marketplace" />
+  <meta name="author" content="Darshil Detroja" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://darshildetroja.vercel.app/projects/stayly.html" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Stayly",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "Web",
+    "url": "https://darshildetroja.vercel.app/projects/stayly.html",
+    "author": {
+      "@type": "Person",
+      "name": "Darshil Detroja",
+      "url": "https://darshildetroja.vercel.app/"
+    },
+    "description": "Full-stack vacation rental and accommodation marketplace built with Node.js, Express, MongoDB, Mongoose, and EJS (ejs-mate, Bootstrap 5) in MVC architecture with city/country search, 9 category filters, Passport.js local auth, MongoDB-backed express-session, Multer and Cloudinary image uploads, Joi server-side validation, Mapbox geocoding, and star-rated reviews with owner and author access controls."
+  }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background-color: #000; color: #E8DFD8; font-family: 'Montserrat', sans-serif; line-height: 1.7; padding: 2rem 1.5rem; }
+    .container { max-width: 860px; margin: 0 auto; }
+    header { border-bottom: 1px solid rgba(140, 109, 79, 0.3); padding-bottom: 1.5rem; margin-bottom: 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+    .brand { font-size: 1.1rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: #EAD8C7; text-decoration: none; display: flex; align-items: center; gap: 0.75rem; }
+    .brand img { width: 36px; height: 36px; border-radius: 50%; }
+    .nav-links a { color: #A8988B; text-decoration: none; font-size: 0.85rem; letter-spacing: 0.15em; text-transform: uppercase; margin-left: 1rem; }
+    .nav-links a:hover { color: #D4AF37; }
+    h1 { font-family: 'Bebas Neue', sans-serif; font-size: 3.5rem; color: #FFF; margin-bottom: 0.5rem; line-height: 1; }
+    .badge { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #D4AF37; border: 1px solid rgba(212, 175, 55, 0.4); padding: 0.35rem 0.85rem; border-radius: 2px; margin-bottom: 1rem; }
+    p { color: #B3A497; font-size: 1rem; margin-bottom: 1.25rem; font-weight: 300; }
+    ul { color: #BDB0A4; margin-left: 1.25rem; margin-bottom: 1rem; font-size: 0.95rem; }
+    li { margin-bottom: 0.45rem; }
+    .box { background: #0E0C0A; border: 1px solid rgba(140, 109, 79, 0.35); padding: 1.5rem; border-radius: 4px; margin: 1.5rem 0; }
+    .tech-pill { display: inline-block; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.65rem; background: #16120E; border: 1px solid rgba(140, 109, 79, 0.4); color: #E8D7C5; margin-right: 0.5rem; margin-bottom: 0.5rem; border-radius: 2px; }
+    .btn { display: inline-block; background: #16120E; border: 1px solid #D4AF37; color: #EAD8C7; padding: 0.85rem 1.75rem; font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; margin-right: 1rem; margin-top: 1rem; transition: all 0.3s; }
+    .btn:hover { background: #D4AF37; color: #000; }
+    footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(140, 109, 79, 0.2); font-size: 0.8rem; color: #8C6D4F; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="/" class="brand">
+        <img src="/favicon-96x96.png" alt="Crown DP Logo">
+        DARSHIL DETROJA
+      </a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/projects/">All Projects</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <span class="badge">PROJECT 04 // FULL-STACK MARKETPLACE</span>
+      <h1>Stayly</h1>
+      <p><strong>Stayly</strong> is a full-stack vacation rental and accommodation marketplace web application built by <strong>Darshil Detroja</strong> (web developer in Morbi, Gujarat &amp; Marwadi University Computer Engineering student) using <strong>Node.js, Express, MongoDB, Mongoose, and EJS</strong> (with <code>ejs-mate</code> and Bootstrap 5).</p>
+
+      <div class="box">
+        <h2 style="font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; color: #D4AF37; margin-bottom: 0.75rem;">Architecture &amp; Core Capabilities</h2>
+        <ul>
+          <li><strong>MVC Architecture:</strong> Clean separation of Models, Views, and Controllers with server-rendered EJS layouts powered by <code>ejs-mate</code> and Bootstrap 5.</li>
+          <li><strong>Discovery &amp; Filtering:</strong> Search listings by city or country and filter stays across 9 categories — Trending, Rooms, Iconic Cities, Mountain, Castles, Amazing Pools, Camping, Farms, and Arctic.</li>
+          <li><strong>Authentication &amp; Session Persistence:</strong> Secured via Passport.js (<code>passport-local</code>) with persistent MongoDB-backed sessions using <code>express-session</code> and <code>connect-mongo</code>.</li>
+          <li><strong>Full CRUD &amp; Cloud Media:</strong> Authenticated hosts can create, edit, and delete property listings with category assignment and cloud image uploads via Multer and Cloudinary.</li>
+          <li><strong>Validation, Maps &amp; Reviews:</strong> Enforces Joi server-side schema validation, interactive Mapbox geocoding and map visualization, and a star-rated review system with strict owner and author access controls.</li>
+        </ul>
+
+        <div style="margin-top: 1rem;">
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Mongoose</span>
+          <span class="tech-pill">EJS &amp; ejs-mate</span>
+          <span class="tech-pill">Bootstrap 5</span>
+          <span class="tech-pill">Passport.js</span>
+          <span class="tech-pill">connect-mongo</span>
+          <span class="tech-pill">Multer &amp; Cloudinary</span>
+          <span class="tech-pill">Joi Validation</span>
+          <span class="tech-pill">Mapbox Geocoding</span>
+        </div>
+      </div>
+
+      <a href="https://github.com/Darshil-Detroja?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn">Explore GitHub Profile ↗</a>
+      <a href="/#work" class="btn">View in Portfolio →</a>
+    </main>
+
+    <footer>
+      <p>© 2026 Darshil Detroja • Full-Stack Web Developer in Morbi • Marwadi University</p>
+    </footer>
+  </div>
+</body>
+</html>

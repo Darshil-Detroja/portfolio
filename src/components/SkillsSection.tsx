@@ -6,17 +6,17 @@ const bentoCategories = [
   {
     title: 'WEB & FRONTEND DEVELOPMENT',
     badge: 'CORE PILLAR',
-    items: ['ReactJS', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap', 'UI/UX Design', 'npm / Vite'],
-    description: 'Crafting responsive, clean, and interactive user interfaces with modern React, JavaScript, structured semantic HTML5/CSS3, and component styling.',
+    items: ['ReactJS', 'JavaScript', 'HTML5', 'CSS3', 'EJS', 'Bootstrap', 'UI/UX Design', 'npm / Vite'],
+    description: 'Crafting responsive, clean, and interactive user interfaces with modern React, JavaScript, server-rendered EJS templates, semantic HTML5/CSS3, and Bootstrap 5.',
     stat: '100% RESPONSIVE',
     colSpan: 'lg:col-span-7',
   },
   {
     title: 'BACKEND & DATABASE SYSTEMS',
     badge: 'SERVER & DATA',
-    items: ['PHP', 'MySQL', 'Supabase', 'XAMPP Server', 'Local Storage', 'REST APIs'],
-    description: 'Developing server-side application logic, relational schema designs, patient/user authentication flows, and structured database queries.',
-    stat: 'SQL & RELATIONAL',
+    items: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'Passport.js', 'Cloudinary', 'Mapbox', 'PHP', 'MySQL', 'Supabase', 'REST APIs'],
+    description: 'Developing MVC full-stack applications, REST APIs, MongoDB-backed session authentication, Joi server validation, cloud media pipelines, and relational SQL schemas.',
+    stat: 'MVC & FULL-STACK',
     colSpan: 'lg:col-span-5',
   },
   {
